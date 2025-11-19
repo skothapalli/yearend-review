@@ -1,0 +1,1 @@
+INSERT INTO users (email, hashed_password) VALUES ('employee@example.com', 'hashedpassword');
